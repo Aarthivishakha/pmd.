@@ -10,7 +10,7 @@
 
   <groupId>org.springframework.samples</groupId>
   <artifactId>spring-petclinic</artifactId>
-  <version>4.0.0-SNAPSHOT</version>
+  <version>4.0.0</version>
 
   <name>petclinic</name>
 
@@ -437,4 +437,5 @@
       </build>
     </profile>
   </profiles>
+   
 </project>
